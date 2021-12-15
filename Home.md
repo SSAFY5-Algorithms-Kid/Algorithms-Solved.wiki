@@ -9,7 +9,6 @@
 **목차**
 - [😎 스터디 인원](#-스터디-인원)
 - [📖 스터디 소개](#-스터디-소개)
-  - [📒 스터디 진행](#-스터디-진행)
   - [🏆 스터디 활동](#-스터디-활동)
   - [💡 스터디 규칙](#-스터디-규칙)
   - [💻 Github 컨벤션](#-github-컨벤션)
@@ -38,14 +37,6 @@
 <br><br>
 
 ## 📖 스터디 소개
-
-### 📒 스터디 진행
-
-- [알고리즘 풀이](https://github.com/SSAFY5-Algorithms-Kid/Algorithms-Solved)
-- [알고리즘 이론](https://github.com/SSAFY5-Algorithms-Kid/Algorithms-Concept)
-- [자료구조](https://github.com/SSAFY5-Algorithms-Kid/Data-Structure)
-
-<br>
 
 ### 🏆 스터디 활동
 - 4월 우수 계획/활동 스터디 선정
