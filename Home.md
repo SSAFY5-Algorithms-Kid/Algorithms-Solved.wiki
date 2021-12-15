@@ -1,6 +1,6 @@
 # 📚 SSAFY 스터디 『알린이』
 
-<div align="center">
+<br><div align="center">
 
 <img src="https://user-images.githubusercontent.com/45550607/132973232-8ab621b1-8b59-4e3a-8300-86d8921a5eaa.png" alt="algorithm-kid">
 
@@ -21,18 +21,58 @@
 
 <table align="center" width="50%">
   <tr>
-    <td align="center"><a href="https://github.com/950804sy"><img src="https://avatars.githubusercontent.com/u/26521279?v=4" style="width:50px;border-radius:50%;"></a><br><b>김수연</b><br><a href="https://github.com/950804sy" title="Github">💻</a></td>
-    <td align="center"><a href="https://github.com/yoonzuckerberg"><img src="https://avatars.githubusercontent.com/u/80167870?v=4" style="width:50px;border-radius:50%;"></a><br><b>김윤주</b><br><a href="https://github.com/yoonzuckerberg" title="Github">💻</a> <a href="https://zzapi.tistory.com/" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/kjungyoun"><img src="https://avatars.githubusercontent.com/u/48318620?v=4" style="width:50px;border-radius:50%;"></a><br><b>김정윤</b><br><a href="https://github.com/kjungyoun" title="Github">💻</a> <a href="https://kjyoun0729.tistory.com/" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/eona1301"><img src="https://avatars.githubusercontent.com/u/45550607?v=4" style="width:50px;border-radius:50%;"></a><br><b>당현아</b><br><a href="https://github.com/eona1301" title="Github">💻</a><a href="https://velog.io/@eona1301" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/minkpang"><img src="https://avatars.githubusercontent.com/u/50613287?v=4" style="width:50px;border-radius:50%;"></a><br><b>박민광</b><br><a href="https://github.com/minkpang" title="Github">💻</a> <a href="https://crazy-enough.tistory.com/" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/Devjunku"><img src="https://avatars.githubusercontent.com/u/77471689?v=4" style="width:50px;border-radius:50%;"></a><br><b>박준규</b><br><a href="https://github.com/Devjunku" title="Github">💻</a> <a href="https://velog.io/@dev-junku" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/jeus1112"><img src="https://avatars.githubusercontent.com/u/56018285?v=4" style="width:50px;border-radius:50%;"></a><br><b>심재우</b><br><a href="https://github.com/jeus1112" title="Github">💻</a></td>
-    <td align="center"><a href="https://github.com/jwsims1995"><img src="https://avatars.githubusercontent.com/u/61106845?v=4" style="width:50px;border-radius:50%;"></a><br><b>심재원</b><br><a href="https://github.com/jwsims1995" title="Github">💻</a> <a href="https://won-percent.tistory.com/" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/uj02017"><img src="https://avatars.githubusercontent.com/u/80830384?v=4" style="width:50px;border-radius:50%;"></a><br><b>전중훈</b><br><a href="https://github.com/uj02017" title="Github">💻</a> <a href="https://jjoonghoon.tistory.com/" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/JWeonseok"><img src="https://avatars.githubusercontent.com/u/77473524?v=4" style="width:50px;border-radius:50%;"></a><br><b>정원석</b><br><a href="https://github.com/JWeonseok" title="Github">💻</a></td>
+    <td align="center"><a href="https://github.com/950804sy"><img src="https://avatars.githubusercontent.com/u/26521279?v=4"></a></td>
+    <td align="center"><a href="https://github.com/yoonzuckerberg"><img src="https://avatars.githubusercontent.com/u/80167870?v=4"></a></td>
+    <td align="center"><a href="https://github.com/kjungyoun"><img src="https://avatars.githubusercontent.com/u/48318620?v=4"></a></td>
+    <td align="center"><a href="https://github.com/eona1301"><img src="https://avatars.githubusercontent.com/u/45550607?v=4"></a></td>
+    <td align="center"><a href="https://github.com/minkpang"><img src="https://avatars.githubusercontent.com/u/50613287?v=4"></a></td>
+    <td align="center"><a href="https://github.com/Devjunku"><img src="https://avatars.githubusercontent.com/u/77471689?v=4"></a></td>
+    <td align="center"><a href="https://github.com/jeus1112"><img src="https://avatars.githubusercontent.com/u/56018285?v=4"></a></td>
+    <td align="center"><a href="https://github.com/jwsims1995"><img src="https://avatars.githubusercontent.com/u/61106845?v=4"></a></td>
+    <td align="center"><a href="https://github.com/uj02017"><img src="https://avatars.githubusercontent.com/u/80830384?v=4"></a></td>
+    <td align="center"><a href="https://github.com/JWeonseok"><img src="https://avatars.githubusercontent.com/u/77473524?v=4"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>김수연</b></td>
+    <td align="center"><b>김윤주</b></td>
+    <td align="center"><b>김정윤</b></td>
+    <td align="center"><b>당현아</b></td>
+    <td align="center"><b>박민광</b></td>
+    <td align="center"><b>박준규</b></td>
+    <td align="center"><b>심재우</b></td>
+    <td align="center"><b>심재원</b></td>
+    <td align="center"><b>전중훈</b></td>
+    <td align="center"><b>정원석</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/950804sy" title="Github">💻</a></td>
+    <td align="center"><a href="https://github.com/yoonzuckerberg" title="Github">💻</a> <a href="https://zzapi.tistory.com/" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/kjungyoun" title="Github">💻</a> <a href="https://kjyoun0729.tistory.com/" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/eona1301" title="Github">💻</a><a href="https://velog.io/@eona1301" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/minkpang" title="Github">💻</a> <a href="https://crazy-enough.tistory.com/" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/Devjunku" title="Github">💻</a> <a href="https://velog.io/@dev-junku" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/jeus1112" title="Github">💻</a></td>
+    <td align="center"><a href="https://github.com/jwsims1995" title="Github">💻</a> <a href="https://won-percent.tistory.com/" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/uj02017" title="Github">💻</a> <a href="https://jjoonghoon.tistory.com/" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/JWeonseok" title="Github">💻</a></td>
+  </tr>
+  <tr>
+    <td align="center">2</td>
+    <td align="center">1 2 3</td>
+    <td align="center">3</td>
+    <td align="center">1 2 3</td>
+    <td align="center">2 3</td>
+    <td align="center">3</td>
+    <td align="center">2 3</td>
+    <td align="center">2</td>
+    <td align="center">1 2 3</td>
+    <td align="center">2 3</td>
   </tr>
 </table>
+
+- 1기 (2021/02/10 ~ 2021/03/22) : 서울캠퍼스 13반 알고리즘 인원
+- 2기 (2021/03/23 ~ 2021/12/05) : 서울캠퍼스 연합 알고리즘 + CS 인원
+- 3기 (2021/12/06 ~ ing) : 서울캠퍼스 취업스터디(알고리즘 + CS + 면접 등) 인원
 
 <br><br>
 
@@ -43,22 +83,22 @@
 - 5월 우수 계획/활동 스터디 선정
 - 10월 우수 계획/활동 스터디 선정
 
-<br>
+<br><br>
 
 ### 💡 스터디 규칙
 
 1. 본 스터디는 삼성청년SW아카데미 5기 이수하는 교육생을 대상으로 모집, 운영하고 있습니다.
-2. 본 스터디는 Github, Notion 등의 협업 툴을 사용하는 개발자 소통 방법을 익혀가며, 알고리즘 및 CS 개념 공부, 취업준비(자기소개서) 등을 함께하는 스터디입니다.
+2. 본 스터디는 Github, Notion 등의 협업 툴을 사용하는 개발자 소통 방법을 익혀가며, 알고리즘 및 CS 개념 공부, 취업 준비(자기소개서) 등을 함께하는 스터디입니다.
 3. 본 스터디는 디스코드 채널을 활용해 진행합니다.
 4. 본 스터디는 Daily로 운영합니다.
     - 일자 : 평일(공휴일 제외) 필수
     - 시간 : 14시
     - 진행 : 디스코드 채널
-5. 본 스터디는 매일 코어 공부시간 (Daily 참여) 및 공부 내용을 공유합니다.
-    - 마감 : 매일 06시부터 익일 06시까지
-      - 미제출 시 벌금 1,000원 (익일 스터디장이 확인 후 공지 ; 벌금은 모임 통장으로)
+5. 본 스터디는 매일 과제를 수행하고 리뷰합니다.
+    - 마감 : 익일 14시까지
+      - 미제출 시 벌금 1,000원 (익일 스터디 장이 확인 후 공지 ; 벌금은 모임 통장으로)
     - 제출 : 디스코드 > "스터디-결과보고" 채널
-    - 비고 : 사전 안내 시 주 1회 공결 가능
+    - 비고 : 사전 안내 시 취업 활동 외 주 1회 공결 가능
 
 <br>
 
@@ -67,9 +107,10 @@
 1. Branch 기준
    - main : 스터디 최상단 Branch로 Pull Request의 결과가 모여집니다.
    - 개별 : `개인이름(혹은 아이디)_요일_<주제>` 의 공통된 양식으로 만듭니다.
-     - 주제 : algo, data 등의 분류가능한 키워드면 됩니다.
+     - 주제 : algo, data 등의 분류 가능한 키워드면 됩니다.
 2. Pull Request 양식은 다음과 같습니다. 꼭 확인하여 활발한 코드 리뷰를 진행해주세요.
    - Pull Request Name : `사이트_번호_이름`
+   - 사이트 : 백준(BOJ), SW Expert Academy(SWEA), Programmers(PRO) 처럼 알수있게만 해주시면 됩니다.
    - 내용 : 문제 풀이 중점, 핵심 내용, 질의 사항, 유사 추천 문제 등
 3. Merge 기준은 다음과 같습니다. 개별적으로 확인해주세요.
    - 코드 리뷰가 과반수(4명) 이상에 도달하였을 경우
@@ -77,7 +118,7 @@
    - branch 당 Pull Request는 하나이기에 다음 문제 PR을 보내기 위한 경우
 4. Pull 방법 : `git pull origin main`
 
-<br>
+<br><br>
 
 ### 📋 스터디 연혁
 
