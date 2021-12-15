@@ -9,7 +9,7 @@
 **목차**
 - [😎 스터디 인원](#-스터디-인원)
 - [📖 스터디 소개](#-스터디-소개)
-  - [🏆 스터디 활동](#-스터디-활동)
+  - [🏆 스터디 수상](#-스터디-수상)
   - [💡 스터디 규칙](#-스터디-규칙)
   - [💻 Github 컨벤션](#-github-컨벤션)
   - [📋 스터디 연혁](#-스터디-연혁)
@@ -24,7 +24,7 @@
     <td align="center"><a href="https://github.com/950804sy"><img src="https://avatars.githubusercontent.com/u/26521279?v=4" style="width:80px;border-radius:50%;"></a><br><b>김수연</b><br><a href="https://github.com/950804sy" title="Github">💻</a></td>
     <td align="center"><a href="https://github.com/yoonzuckerberg"><img src="https://avatars.githubusercontent.com/u/80167870?v=4" style="width:80px;border-radius:50%;"></a><br><b>김윤주</b><br><a href="https://github.com/yoonzuckerberg" title="Github">💻</a> <a href="https://zzapi.tistory.com/" title="기술블로그">📝</a></td>
     <td align="center"><a href="https://github.com/kjungyoun"><img src="https://avatars.githubusercontent.com/u/48318620?v=4" style="width:80px;border-radius:50%;"></a><br><b>김정윤</b><br><a href="https://github.com/kjungyoun" title="Github">💻</a> <a href="https://kjyoun0729.tistory.com/" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/eona1301"><img src="https://avatars.githubusercontent.com/u/45550607?v=4" style="width:80px;border-radius:50%;"></a><br><b>당현아</b><br><a href="https://github.com/SSAFY5-Algorithms-Kid/Algorithms-Kid" title="스터디장">💼</a> <a href="https://github.com/eona1301" title="Github">💻</a> <a href="https://velog.io/@eona1301" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/eona1301"><img src="https://avatars.githubusercontent.com/u/45550607?v=4" style="width:80px;border-radius:50%;"></a><br><b>당현아</b><br><a href="https://github.com/SSAFY5-Algorithms-Kid/Algorithms-Kid" title="스터디장">💼</a><a href="https://github.com/eona1301" title="Github">💻</a><a href="https://velog.io/@eona1301" title="기술블로그">📝</a></td>
     <td align="center"><a href="https://github.com/minkpang"><img src="https://avatars.githubusercontent.com/u/50613287?v=4" style="width:80px;border-radius:50%;"></a><br><b>박민광</b><br><a href="https://github.com/minkpang" title="Github">💻</a> <a href="https://crazy-enough.tistory.com/" title="기술블로그">📝</a></td>
     <td align="center"><a href="https://github.com/Devjunku"><img src="https://avatars.githubusercontent.com/u/77471689?v=4" style="width:80px;border-radius:50%;"></a><br><b>박준규</b><br><a href="https://github.com/Devjunku" title="Github">💻</a> <a href="https://velog.io/@dev-junku" title="기술블로그">📝</a></td>
     <td align="center"><a href="https://github.com/jeus1112"><img src="https://avatars.githubusercontent.com/u/56018285?v=4" style="width:80px;border-radius:50%;"></a><br><b>심재우</b><br><a href="https://github.com/jeus1112" title="Github">💻</a></td>
@@ -38,7 +38,7 @@
 
 ## 📖 스터디 소개
 
-### 🏆 스터디 활동
+### 🏆 스터디 수상
 - 4월 우수 계획/활동 스터디 선정
 - 5월 우수 계획/활동 스터디 선정
 - 10월 우수 계획/활동 스터디 선정
