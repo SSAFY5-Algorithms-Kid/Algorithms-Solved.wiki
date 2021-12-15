@@ -19,19 +19,20 @@
 
 ## 😎 스터디 인원
 
-<table align="center" >
+<table align="center" width="50%">
   <tr>
-    <td align="center"><a href="https://github.com/950804sy"><img src="https://avatars.githubusercontent.com/u/26521279?v=4" style="width:80px;border-radius:50%;"></a><br><b>김수연</b><br><a href="https://github.com/950804sy" title="Github">💻</a></td>
-    <td align="center"><a href="https://github.com/yoonzuckerberg"><img src="https://avatars.githubusercontent.com/u/80167870?v=4" style="width:80px;border-radius:50%;"></a><br><b>김윤주</b><br><a href="https://github.com/yoonzuckerberg" title="Github">💻</a> <a href="https://zzapi.tistory.com/" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/kjungyoun"><img src="https://avatars.githubusercontent.com/u/48318620?v=4" style="width:80px;border-radius:50%;"></a><br><b>김정윤</b><br><a href="https://github.com/kjungyoun" title="Github">💻</a> <a href="https://kjyoun0729.tistory.com/" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/eona1301"><img src="https://avatars.githubusercontent.com/u/45550607?v=4" style="width:80px;border-radius:50%;"></a><br><b>당현아</b><br><a href="https://github.com/SSAFY5-Algorithms-Kid/Algorithms-Kid" title="스터디장">💼</a><a href="https://github.com/eona1301" title="Github">💻</a><a href="https://velog.io/@eona1301" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/minkpang"><img src="https://avatars.githubusercontent.com/u/50613287?v=4" style="width:80px;border-radius:50%;"></a><br><b>박민광</b><br><a href="https://github.com/minkpang" title="Github">💻</a> <a href="https://crazy-enough.tistory.com/" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/950804sy"><img src="https://avatars.githubusercontent.com/u/26521279?v=4" style="width:50px;border-radius:50%;"></a><br><b>김수연</b><br><a href="https://github.com/950804sy" title="Github">💻</a></td>
+    <td align="center"><a href="https://github.com/yoonzuckerberg"><img src="https://avatars.githubusercontent.com/u/80167870?v=4" style="width:50px;border-radius:50%;"></a><br><b>김윤주</b><br><a href="https://github.com/yoonzuckerberg" title="Github">💻</a> <a href="https://zzapi.tistory.com/" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/kjungyoun"><img src="https://avatars.githubusercontent.com/u/48318620?v=4" style="width:50px;border-radius:50%;"></a><br><b>김정윤</b><br><a href="https://github.com/kjungyoun" title="Github">💻</a> <a href="https://kjyoun0729.tistory.com/" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/eona1301"><img src="https://avatars.githubusercontent.com/u/45550607?v=4" style="width:50px;border-radius:50%;"></a><br><b>당현아</b><br><a href="https://github.com/eona1301" title="Github">💻</a><a href="https://velog.io/@eona1301" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/minkpang"><img src="https://avatars.githubusercontent.com/u/50613287?v=4" style="width:50px;border-radius:50%;"></a><br><b>박민광</b><br><a href="https://github.com/minkpang" title="Github">💻</a> <a href="https://crazy-enough.tistory.com/" title="기술블로그">📝</a></td>
+
 </tr><tr>
-    <td align="center"><a href="https://github.com/Devjunku"><img src="https://avatars.githubusercontent.com/u/77471689?v=4" style="width:80px;border-radius:50%;"></a><br><b>박준규</b><br><a href="https://github.com/Devjunku" title="Github">💻</a> <a href="https://velog.io/@dev-junku" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/jeus1112"><img src="https://avatars.githubusercontent.com/u/56018285?v=4" style="width:80px;border-radius:50%;"></a><br><b>심재우</b><br><a href="https://github.com/jeus1112" title="Github">💻</a></td>
-    <td align="center"><a href="https://github.com/jwsims1995"><img src="https://avatars.githubusercontent.com/u/61106845?v=4" style="width:80px;border-radius:50%;"></a><br><b>심재원</b><br><a href="https://github.com/jwsims1995" title="Github">💻</a> <a href="https://won-percent.tistory.com/" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/uj02017"><img src="https://avatars.githubusercontent.com/u/80830384?v=4" style="width:80px;border-radius:50%;"></a><br><b>전중훈</b><br><a href="https://github.com/uj02017" title="Github">💻</a> <a href="https://jjoonghoon.tistory.com/" title="기술블로그">📝</a></td>
-    <td align="center"><a href="https://github.com/JWeonseok"><img src="https://avatars.githubusercontent.com/u/77473524?v=4" style="width:80px;border-radius:50%;"></a><br><b>정원석</b><br><a href="https://github.com/JWeonseok" title="Github">💻</a></td>
+    <td align="center"><a href="https://github.com/Devjunku"><img src="https://avatars.githubusercontent.com/u/77471689?v=4" style="width:50px;border-radius:50%;"></a><br><b>박준규</b><br><a href="https://github.com/Devjunku" title="Github">💻</a> <a href="https://velog.io/@dev-junku" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/jeus1112"><img src="https://avatars.githubusercontent.com/u/56018285?v=4" style="width:50px;border-radius:50%;"></a><br><b>심재우</b><br><a href="https://github.com/jeus1112" title="Github">💻</a></td>
+    <td align="center"><a href="https://github.com/jwsims1995"><img src="https://avatars.githubusercontent.com/u/61106845?v=4" style="width:50px;border-radius:50%;"></a><br><b>심재원</b><br><a href="https://github.com/jwsims1995" title="Github">💻</a> <a href="https://won-percent.tistory.com/" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/uj02017"><img src="https://avatars.githubusercontent.com/u/80830384?v=4" style="width:50px;border-radius:50%;"></a><br><b>전중훈</b><br><a href="https://github.com/uj02017" title="Github">💻</a> <a href="https://jjoonghoon.tistory.com/" title="기술블로그">📝</a></td>
+    <td align="center"><a href="https://github.com/JWeonseok"><img src="https://avatars.githubusercontent.com/u/77473524?v=4" style="width:50px;border-radius:50%;"></a><br><b>정원석</b><br><a href="https://github.com/JWeonseok" title="Github">💻</a></td>
   </tr>
 </table>
 
